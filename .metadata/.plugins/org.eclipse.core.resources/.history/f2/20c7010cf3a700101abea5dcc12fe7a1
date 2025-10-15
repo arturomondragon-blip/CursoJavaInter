@@ -1,0 +1,14 @@
+package Excepcion;
+
+public class EjemploDos {
+	public static void recursivo() {
+        recursivo(); // llamada infinita
+    }
+
+    public static void main(String[] args) {
+        recursivo();
+    }
+	public static void main(String[] args) {
+
+	}
+}

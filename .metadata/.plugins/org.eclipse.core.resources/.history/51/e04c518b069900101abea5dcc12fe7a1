@@ -1,0 +1,8 @@
+package test;
+
+public class miClase {
+	public int numero = 10;
+	public void miMetodo(){
+		System.out.println("Mi clase tiene un " + numero);
+	}
+}

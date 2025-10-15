@@ -1,0 +1,10 @@
+oct. 13, 2025 1:36:55 P. M. EjemploLog main
+ADVERTENCIA: Inicio del programa
+oct. 13, 2025 1:36:55 P. M. EjemploLog main
+GRAVE: Error al dividir: / by zero
+java.lang.ArithmeticException: / by zero
+	at EjemploLog.dividir(EjemploLog.java:26)
+	at EjemploLog.main(EjemploLog.java:15)
+
+oct. 13, 2025 1:36:55 P. M. EjemploLog main
+ADVERTENCIA: Fin del programa

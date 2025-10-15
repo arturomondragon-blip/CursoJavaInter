@@ -1,0 +1,9 @@
+package Excepcion;
+
+public class EjemploUno {
+	public static void main(String[] args) {
+        int resultado = 10 / 0; // División entre cero
+        System.out.println(resultado);
+    }
+
+}

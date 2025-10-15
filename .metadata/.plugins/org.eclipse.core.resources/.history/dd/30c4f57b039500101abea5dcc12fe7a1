@@ -1,0 +1,18 @@
+package test;
+
+public class animal {
+	protected String nombre;
+
+    public animal(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public void tomarAgua() {
+        System.out.println(nombre + " toma agua.");
+    }
+
+    public void dormir() {
+        System.out.println(nombre + " está durmiendo.");
+    }
+
+}

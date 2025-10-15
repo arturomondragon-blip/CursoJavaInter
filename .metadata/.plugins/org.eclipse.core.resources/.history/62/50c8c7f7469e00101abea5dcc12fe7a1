@@ -1,0 +1,18 @@
+package test;
+
+public class Main {
+    public static void main(String[] args) {
+        Felino miFelino = new Felino("león", 58);
+
+        miFelino.tomarAgua(); // método sobrescrito
+        miFelino.dormir();      // método heredado de Animal
+        miFelino.cazar();       // método propio de Felino
+        
+        perro miPerro = new perro ("pastor alemán", 29);
+        miPerro.tomarAgua(); // método sobrescrito
+        miPerro.dormir();      // método heredado de Animal
+        miPerro.hacerLadrido();
+        miPerro.correr();
+       
+    }
+}

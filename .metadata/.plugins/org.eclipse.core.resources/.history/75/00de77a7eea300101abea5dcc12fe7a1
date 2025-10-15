@@ -1,0 +1,8 @@
+package polimorfismo;
+
+public class Vehiculo {
+	public void arrancar() {
+		System.out.println("El vehilo esta arrancando");
+	}
+
+}

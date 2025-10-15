@@ -1,0 +1,6 @@
+oct. 14, 2025 8:19:17 P. M. EjemploLog main
+INFORMACIÓN: Inicio del programa
+oct. 14, 2025 8:19:17 P. M. EjemploLog main
+INFORMACIÓN: El resultado es: 2
+oct. 14, 2025 8:19:17 P. M. EjemploLog main
+INFORMACIÓN: Fin del programa

@@ -1,0 +1,13 @@
+package test;
+
+public class felino extends animal{
+	 public felino(String nombre) {
+	        super(nombre); // Llama al constructor de la clase padre
+	    }
+
+	    public void cazar() {
+	        System.out.println(nombre + " está cazando.");
+	    }
+}
+
+

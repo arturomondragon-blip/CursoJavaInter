@@ -1,0 +1,2 @@
+oct. 14, 2025 8:24:13 P. M. EjemploLog configurarLogger
+INFORMACIÓN: Inicio del programa

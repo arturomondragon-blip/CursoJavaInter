@@ -1,0 +1,27 @@
+package generic;
+
+public class Caja<T> {
+    private T valor;
+    
+    public <M> void imprimirArray(M[] array) {
+        for (M elemento : array) {
+            System.out.println(elemento);
+        }
+    }
+
+    public void setValor(T valor) {
+        this.valor = valor;
+    }
+
+    public T getValor() {
+        return valor;
+    }
+    public static void main(String[] args) {
+    	Caja<String> caja = new Caja<>();
+        caja.setValor("Hola");
+        String texto = caja.getValor(); 
+        System.out.println("El valor de la caja es: " + texto);
+        caja.imprimirArray(null);
+    }
+}
+

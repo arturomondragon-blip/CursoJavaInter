@@ -1,0 +1,8 @@
+package Excepcion;
+
+public class EjemploDos {
+	public static void main(String[] args) {
+		String texto = null;
+		System.out.println(texto.length()); // acceso a objeto nulo
+	}
+}

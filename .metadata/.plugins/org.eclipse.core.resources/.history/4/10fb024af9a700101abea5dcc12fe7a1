@@ -1,0 +1,21 @@
+package generic;
+
+public class Caja<T> {
+    private T valor;
+
+    public void setValor(T valor) {
+        this.valor = valor;
+    }
+
+    public T getValor() {
+        return valor;
+    }
+    public static void main(String[] args) {
+    	Caja<String> caja = new Caja<>();
+        caja.setValor("Hola");
+        String texto = caja.getValor(); // No hace falta hacer cast
+
+        System.out.println("El valor de la caja es: " + texto);
+    }
+}
+

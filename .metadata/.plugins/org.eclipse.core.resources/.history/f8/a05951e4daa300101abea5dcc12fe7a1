@@ -1,0 +1,12 @@
+package paqueteUno;
+
+public class ClaseUno {
+    public String nombre = "Arturo";
+
+    public static void main(String[] args) {
+        ClaseUno obj = new ClaseUno(); 
+        System.out.println(obj.nombre); 
+    }
+
+
+}

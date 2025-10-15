@@ -1,0 +1,5 @@
+package herencia.herenciaMultiple.interfaces;
+
+public interface Nadador {
+	void nadador();
+}

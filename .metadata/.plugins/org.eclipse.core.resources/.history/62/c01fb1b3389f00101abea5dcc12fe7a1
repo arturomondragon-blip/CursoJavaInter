@@ -1,0 +1,7 @@
+package pruebaVehiculo;
+
+public class Automovil {
+	 public void arrancar() {
+	        System.out.println("El automóvil está arrancando...");
+	    }
+}

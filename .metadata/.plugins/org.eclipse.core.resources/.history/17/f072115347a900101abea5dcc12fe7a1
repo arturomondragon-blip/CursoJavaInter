@@ -1,0 +1,17 @@
+package estatico;
+
+import inmutable.Persona;
+
+public class Animal {
+	public static int contador = 0; 
+
+    public Animal() {
+        contador++;
+    }
+    public static void main(String[] args) {
+    	Persona p = new Persona("Ana", 25);
+    	System.out.println(p.getNombre());
+    	System.out.println(p.getEdad());   
+    	
+    }
+}

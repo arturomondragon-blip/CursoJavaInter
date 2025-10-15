@@ -1,0 +1,21 @@
+package excepcion;
+import java.io.FileWriter;
+import java.io.IOException;
+
+public class Archivo {
+
+	
+
+	    public static void main(String[] args) {
+	        try {
+	            FileWriter escritor = new FileWriter("salida.txt");
+	            escritor.write("Este es un archivo de prueba.\nSegunda línea aquí.");
+	            escritor.close();
+	            System.out.println("Archivo escrito correctamente.");
+	        } catch (IOException e) {
+	            System.out.println("Ocurrió un error al escribir el archivo.");
+	            e.printStackTrace();
+	        }
+	    }
+	
+}

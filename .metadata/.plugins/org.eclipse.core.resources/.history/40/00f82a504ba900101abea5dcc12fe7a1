@@ -1,0 +1,17 @@
+package anotacion;
+import java.util.ArrayList;
+import java.util.List;
+
+public class EjemploDosAnotacion {
+
+	@SuppressWarnings("unchecked")
+    public static void main(String[] args) {
+        List lista = new ArrayList(); // Uso sin genéricos (causa advertencia)
+        lista.add("Hola");
+        lista.add(123);
+
+        for (Object obj : lista) {
+            System.out.println(obj);
+        }
+    }
+}

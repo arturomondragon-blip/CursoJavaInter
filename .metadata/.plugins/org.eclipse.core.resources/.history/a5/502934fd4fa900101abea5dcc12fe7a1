@@ -1,0 +1,18 @@
+package hilos;
+
+public class Cliente implements Runnable {
+	private String nombre;
+    private CuentaBancaria cuenta;
+
+    public Cliente(String nombre, CuentaBancaria cuenta) {
+        this.nombre = nombre;
+        this.cuenta = cuenta;
+    }
+
+    @Override
+    public void run() {
+        for (int i = 1; i <= 2; i++) { // cada cliente intenta retirar 2 veces
+            cuenta.retirarDinero(nombre, 50.0);
+        }
+    }
+}

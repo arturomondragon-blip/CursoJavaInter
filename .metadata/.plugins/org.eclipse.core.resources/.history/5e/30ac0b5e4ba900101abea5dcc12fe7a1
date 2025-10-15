@@ -1,0 +1,25 @@
+package anotacion;
+import java.util.ArrayList;
+import java.util.List;
+
+public class EjemploDosAnotacion {
+
+	@Deprecated  // Marca este método como obsoleto
+    public static void metodoAntiguo() {
+        System.out.println("Método antiguo: está obsoleto.");
+    }
+
+    // Nuevo método recomendado
+    public static void metodoNuevo() {
+        System.out.println("Método nuevo: úsame en lugar del antiguo.");
+    }
+
+    public static void main(String[] args) {
+        // Llamada al método antiguo (marcado como deprecated)
+        metodoAntiguo();
+
+        // Llamada al método nuevo (recomendado)
+        metodoNuevo();
+    }
+
+}

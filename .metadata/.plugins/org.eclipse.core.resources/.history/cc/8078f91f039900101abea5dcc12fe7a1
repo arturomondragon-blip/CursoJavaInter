@@ -1,0 +1,21 @@
+package test;
+
+public class miClase {
+	public static void main(String[] args) {
+        // Crear objetos innecesarios
+        String str1 = new String("Hola");
+        String str2 = new String("Mundo");
+        
+        System.out.println(str1 + str2);
+
+        // Hacer que los objetos sean elegibles para recolección
+        str1 = null;
+        str2 = null;
+
+        // Sugerir al JVM que ejecute el recolector de basura
+        System.gc();
+
+        System.out.println("Sugerencia para ejecutar Garbage Collector hecha.");
+    }
+
+}

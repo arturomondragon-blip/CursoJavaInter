@@ -1,0 +1,12 @@
+package anotacion;
+
+public class Gallina extends Ave {
+
+	public static void main(String[] args) {
+		@Override
+	    void hacerSonido() {
+	        System.out.println("Guau guau");
+	    }
+	}
+
+}

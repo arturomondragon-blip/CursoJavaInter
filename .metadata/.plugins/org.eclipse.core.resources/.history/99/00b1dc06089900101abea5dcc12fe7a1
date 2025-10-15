@@ -1,0 +1,12 @@
+package test;
+
+public class MiClaseDos {
+	
+	public static void main(String[] args) {
+        System.out.println("Hola Mundo");
+    }
+	public int numero = 10;
+	public void miMetodo(){
+		System.out.println("Mi clase tiene un " + numero);
+	}
+}

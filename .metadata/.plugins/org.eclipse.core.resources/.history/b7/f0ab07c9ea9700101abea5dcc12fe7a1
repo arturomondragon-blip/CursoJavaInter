@@ -1,0 +1,17 @@
+package test;
+
+public class perro extends animal {
+	
+	public perro(String nombre) {
+        super(nombre);
+    }
+
+    public void hacerLadrido() {
+        System.out.println("El "+nombre + " dice: Guau");
+    }
+
+    public void correr() {
+        System.out.println("El "+nombre + " está corriendo.");
+    }
+
+}

@@ -1,0 +1,7 @@
+package herencia;
+
+import herencia.interfaces.*;
+
+public class Celular implements Llamada, Mensaje {
+
+}

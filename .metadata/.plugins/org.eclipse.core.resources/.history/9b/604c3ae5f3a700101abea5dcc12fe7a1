@@ -1,0 +1,8 @@
+package Excepcion;
+
+public class EjemploUno {
+	public static void main(String[] args) {
+        int[] numeros = new int[999999999]; // arreglo demasiado grande
+    }
+}
+
